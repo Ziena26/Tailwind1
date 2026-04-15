@@ -1,26 +1,20 @@
-// import React from "react";
-// import Nav from "./Nav";
-// import Hero from "./Hero";
-// import Features from "./Features";
-// import Schedule from "./Schedule";
-// import Monitor from "./Monitor";
-// import Price from "./Price";
-// import Service from "./Service";
-// import Footer from "./Footer";
+import React from "react";
+import Navbar from "./Navbar";
+import ShowCase from "./Showcase";
+import MenuSection from "./MenuSection";
+import ChefSection from "./ChefSection";
+import Footer from "./Footer";
 
-// const Web1 = () => {
-//   return (
-//     <div>
-//       <Nav />
-//       <Hero />
-//       <Features />
-//       <Schedule />
-//       <Monitor />
-//       <Price />
-//       <Service />
-//       <Footer />
-//     </div>
-//   );
-// };
+const Web1 = () => {
+  return (
+    <div>
+      <Navbar />
+      <ShowCase />
+      <MenuSection />
+      <ChefSection />
+      <Footer />
+    </div>
+  );
+};
 
-// export default Web1;
+export default Web1;

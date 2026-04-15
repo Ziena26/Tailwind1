@@ -1,57 +1,43 @@
+import GrilledSteak from "../assets/GrilledSteak.avif";
+import HealthySalad from "../assets/HealthySalad.avif";
+import ItalianPast from "../assets/ItalianPasta.avif";
+import chefInfo1 from "../assets/chefInfo.avif";
 export const navLinks = [
   { name: "Home", href: "#" },
-  { name: "Courses", href: "#" },
-  { name: "Teachers", href: "#" },
-  { name: "Pricing", href: "#" },
+  { name: "Menu", href: "#" },
+  { name: "About", href: "#" },
+  { name: "Reservation", href: "#" },
   { name: "Contact", href: "#" },
 ];
 
-export const courses = [
+export const dishes = [
   {
-    title: "Frontend Basics",
-    description: "Learn HTML, CSS, JavaScript and React basics.",
-    image:
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80",
-    level: "Beginner",
+    name: "Grilled Steak",
+    description: "Juicy grilled beef served with vegetables.",
+    price: "$18",
+    image: GrilledSteak,
   },
   {
-    title: "UI Design Essentials",
-    description: "Understand layout, colors, spacing and user experience.",
-    image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
-    level: "Intermediate",
+    name: "Italian Pasta",
+    description: "Creamy pasta with fresh herbs and parmesan cheese.",
+    price: "$14",
+    image: ItalianPast,
   },
   {
-    title: "Team Project Practice",
-    description: "Build small projects with your classmates step by step.",
-    image:
-      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
-    level: "All Levels",
+    name: "Healthy Salad",
+    description: "Fresh vegetables with a light lemon dressing.",
+    price: "$10",
+    image: HealthySalad,
   },
 ];
 
-export const benefits = [
+export const chefInfo = [
   {
-    icon: "📚",
-    title: "Easy Lessons",
-    description: "Simple and clear lessons for students who are just starting.",
-  },
-  {
-    icon: "👩‍🏫",
-    title: "Friendly Teachers",
-    description: "Supportive teachers who explain step by step.",
-  },
-  {
-    icon: "💻",
-    title: "Practice Projects",
-    description: "Students build real small projects after each lesson.",
+    title: "Our Special Chef",
+    description:
+      "Our chef creates delicious dishes with fresh ingredients and a passion for quality food every day.",
+    image: chefInfo1,
   },
 ];
 
-export const footerLinks = [
-  "About Us",
-  "Courses",
-  "Blog",
-  "Help Center",
-  "Privacy Policy",
-];
+export const footerLinks = ["Menu", "Gallery", "Booking", "Location"];

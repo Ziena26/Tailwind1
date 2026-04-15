@@ -6,9 +6,9 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="w-full bg-indigo-100 shadow-md">
+    <div className="w-full bg-white shadow-md">
       <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-        <div className="text-2xl font-bold text-indigo-700">EduSmart</div>
+        <div className="text-2xl font-bold text-orange-500">FoodHouse</div>
 
         <div className="hidden md:flex gap-6">
           {navLinks.map((link, index) => (
@@ -23,9 +23,8 @@ const Navbar = () => {
         </div>
 
         <div className="hidden md:flex gap-3">
-          <button className="px-4 py-2 bg-white rounded-lg">Sign Up</button>
-          <button className="px-4 py-2 bg-indigo-600 text-white rounded-lg">
-            Login
+          <button className="px-4 py-2 bg-orange-500 text-white rounded-lg">
+            Book Table
           </button>
         </div>
 

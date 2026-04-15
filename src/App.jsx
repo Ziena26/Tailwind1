@@ -1,13 +1,12 @@
 import { useState } from "react";
-//import Web1 from "./Components/Web1";
-import Web2 from "./Components/Web2";
+import Web1 from "./Components/Web1";
 function App() {
   const [count, setCount] = useState(0);
 
   return (
     <>
       <div>
-        <Web2 />
+        <Web1 />
       </div>
     </>
   );
